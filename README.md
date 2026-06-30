@@ -1,3 +1,5 @@
+# Hypernetwork-ViT 模型结构图
+```mermaid
 graph TD
     %% ========== 1. 左侧：临床特征输入 ==========
     ClinRaw[("临床原始特征<br>（B, 9）")] 
@@ -46,12 +48,12 @@ graph TD
     end
 
     %% 连接（带箭头虚线表示动态生成）
-    ReshapeW1 -->|动态权重 W| Block6
-    ReshapeB1 -->|动态偏置 b| Block6
-    ReshapeW2 -->|动态权重 W| Block8
-    ReshapeB2 -->|动态偏置 b| Block8
-    ReshapeW3 -->|动态权重 W| Block10
-    ReshapeB3 -->|动态偏置 b| Block10
+    ReshapeW1 -.->|动态权重 W| Block6
+    ReshapeB1 -.->|动态偏置 b| Block6
+    ReshapeW2 -.->|动态权重 W| Block8
+    ReshapeB2 -.->|动态偏置 b| Block8
+    ReshapeW3 -.->|动态权重 W| Block10
+    ReshapeB3 -.->|动态偏置 b| Block10
 
     %% ========== 样式美化 ==========
     style Shared_MLP fill:#e6f2ff,stroke:#0066cc,stroke-width:2px
